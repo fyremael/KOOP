@@ -1,0 +1,15 @@
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+.DS_Store
+Thumbs.db
+
+.venv/
+venv/
+env/
+
+runs/
+test_artifacts/
+
+notebooks/KOOP_colab_bundle.zip

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybrid-geom-koopman"
+version = "0.1.0"
+description = "JAX skeleton for hybrid geometric and Koopman-instrumented training"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "datasets",
+  "jax",
+  "jaxlib",
+  "numpy",
+  "tokenizers",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["hybrid_geom_koopman*"]
+
+[tool.setuptools.package-data]
+"hybrid_geom_koopman" = ["assets/*.json"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
